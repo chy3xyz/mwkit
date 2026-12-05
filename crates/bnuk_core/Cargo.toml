@@ -1,0 +1,17 @@
+[package]
+name = "bnuk_core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+description = "Core data structures and attribute system for BNUK"
+
+[dependencies]
+bevy_app = { workspace = true }
+bevy_ecs = { workspace = true }
+bevy_reflect = { workspace = true }
+serde = { workspace = true }
+uuid = { workspace = true }
+log = { workspace = true }
